@@ -1,0 +1,52 @@
+{
+  "name": "vue-emoji-lite",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A 38 KB gzipped Vue 3 emoji picker with virtual scrolling, keyword search and skin tones.",
+  "files": [
+    "dist",
+    "NOTICE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "data": "node scripts/data.mjs",
+    "dev": "npm run data && vite",
+    "build": "npm run data && vue-tsc --noEmit && vite build && vue-tsc --declaration --emitDeclarationOnly",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "bench": "npm run build && node scripts/bench.mjs",
+    "prepack": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@emoji-mart/data": "^1.2.1",
+    "@types/node": "^24.19.5",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "emoji-mart": "^5.6.0",
+    "playwright": "^1.60.0",
+    "prettier": "^3.10.2",
+    "typescript": "5.9",
+    "vite": "^6.4.6",
+    "vue": "^3.5.44",
+    "vue-tsc": "^3.4.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/abhinavxd/vue-emoji-lite.git"
+  },
+  "homepage": "https://github.com/abhinavxd/vue-emoji-lite",
+  "author": "Abhinav Raut",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts"
+}

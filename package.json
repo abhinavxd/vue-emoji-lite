@@ -1,6 +1,6 @@
 {
   "name": "vue-emoji-lite",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "A 38 KB gzipped Vue 3 emoji picker with virtual scrolling, keyword search and skin tones.",
   "files": [
